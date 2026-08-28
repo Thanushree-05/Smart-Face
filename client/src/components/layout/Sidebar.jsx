@@ -32,7 +32,6 @@ export default function Sidebar({ isOpen, onClose }) {
       { label: 'Departments', path: '/admin/departments', icon: Building2 },
       { label: 'Subjects', path: '/admin/subjects', icon: BookOpen },
       { label: 'Classes', path: '/admin/classes', icon: Layers },
-      { label: 'Face Registration', path: '/admin/face-registration', icon: ScanFace },
       { label: 'Attendance Records', path: '/admin/attendance', icon: ClipboardCheck },
       { label: 'Reports & Analytics', path: '/admin/reports', icon: FileText },
     ],

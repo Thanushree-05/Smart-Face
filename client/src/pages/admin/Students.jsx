@@ -200,11 +200,6 @@ export default function Students() {
     }
   };
 
-  // Navigate to Face Registration
-  const handleRegisterFaceNav = (studentId) => {
-    navigate(`/admin/face-registration?studentId=${studentId}`);
-  };
-
   return (
     <DashboardLayout title="Students Management">
       {/* Top Header Card */}
@@ -349,13 +344,6 @@ export default function Students() {
                       {/* Actions */}
                       <td className="py-3.5 px-4 sm:px-6 text-right">
                         <div className="flex items-center justify-end gap-1">
-                          <button
-                            onClick={() => handleRegisterFaceNav(student.studentId)}
-                            title={student.faceRegistered ? 'Re-enroll Face' : 'Register Face'}
-                            className="p-1.5 rounded-lg text-slate-400 hover:text-blue-600 hover:bg-blue-50 transition-colors"
-                          >
-                            <ScanFace className="h-4 w-4" />
-                          </button>
                           <button
                             onClick={() => handleOpenEdit(student)}
                             title="Edit Student"

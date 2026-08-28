@@ -44,13 +44,10 @@ export default function AdminDashboard() {
         </div>
 
         <div className="flex items-center gap-2">
-          <Link
-            to="/admin/face-registration"
-            className="inline-flex items-center gap-2 px-4 py-2.5 bg-white text-blue-700 hover:bg-blue-50 text-xs font-bold rounded-xl shadow-sm transition-all"
-          >
-            <ScanFace className="h-4 w-4" />
-            Register Face
-          </Link>
+          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 text-white text-xs font-semibold backdrop-blur-xs border border-white/20">
+            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+            System Live
+          </span>
         </div>
       </div>
 
